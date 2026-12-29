@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there
 I'm a Junior Cybersecurity Enthusiast. 
 I'm currently building my path in cybersecurity - learning step by step, practicing, and trying to understand how things actually work under the hood.
 ## What I'm doing right now
